@@ -1,0 +1,19 @@
+Referência de algumas extensões que talvez utilize no projeto:
+
+* **Gerar Gráficos**
+** https://www.yiiframework.com/extension/yii2-gcharts
+* **Google recpatcha**
+** https://www.yiiframework.com/extension/yii2-recaptcha-widget
+* **Calendar**	
+** https://www.yiiframework.com/extension/yii2fullcalendar
+** https://www.yiiframework.com/extension/yii2-calendarview
+* **Send email**
+** https://www.yiiframework.com/extension/yiisoft/yii2-swiftmailer
+* **Multistep form**
+** https://github.com/beastbytes/yii2-wizard
+* **Export PDF, Excel, etc**
+** https://www.yiiframework.com/extension/yii2-export
+* **PDF**
+**  https://github.com/kartik-v/yii2-mpdf
+* **User**
+** https://github.com/2amigos/yii2-usuario
