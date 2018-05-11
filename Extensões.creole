@@ -17,3 +17,7 @@ Referência de algumas extensões que talvez utilize no projeto:
 **  https://github.com/kartik-v/yii2-mpdf
 * **User**
 ** https://github.com/2amigos/yii2-usuario
+
+Starter Kits
+
+* https://github.com/justcoded/yii2-starter
