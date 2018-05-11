@@ -21,3 +21,5 @@ Referência de algumas extensões que talvez utilize no projeto:
 Starter Kits
 
 * https://github.com/justcoded/yii2-starter
+* https://github.com/desaikalpesh34/yii2-kit
+* https://github.com/artkost/yii2-starter-kit
