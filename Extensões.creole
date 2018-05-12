@@ -17,8 +17,8 @@ Referência de algumas extensões que talvez utilize no projeto:
 **  https://github.com/kartik-v/yii2-mpdf
 * **User**
 ** https://github.com/2amigos/yii2-usuario
-* Temas
-* * https://github.com/dmstr/yii2-adminlte-asset
+* ** Temas**
+** https://github.com/dmstr/yii2-adminlte-asset
 
 Starter Kits
 
