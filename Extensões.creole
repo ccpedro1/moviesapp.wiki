@@ -29,3 +29,4 @@ Starter Kits
 * https://github.com/desaikalpesh34/yii2-kit
 * https://github.com/artkost/yii2-starter-kit
 * https://github.com/max-wen/yii2-smart-starter
+* https://github.com/yii2mod/base
