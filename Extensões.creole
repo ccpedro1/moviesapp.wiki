@@ -21,6 +21,7 @@ Referência de algumas extensões que talvez utilize no projeto:
 * **RBAC**
 ** https://github.com/dektrium/yii2-rbac
 ** https://github.com/yii2mod/yii2-rbac
+** https://github.com/mdmsoft/yii2-admin
 * ** Temas**
 ** https://github.com/dmstr/yii2-adminlte-asset
 
