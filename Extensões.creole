@@ -24,6 +24,7 @@ Referência de algumas extensões que talvez utilize no projeto:
 ** https://github.com/mdmsoft/yii2-admin
 * ** Temas**
 ** https://github.com/dmstr/yii2-adminlte-asset
+** https://github.com/ramosisw/yii2-material-dashboard
 
 Starter Kits
 
